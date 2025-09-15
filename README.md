@@ -10,3 +10,5 @@ Guião 3 ✓
 Guião 4 ✓ (quase)
 
 Thx for the work guys ass Tales
+
+(Original at https://github.com/RovarisTales/CCPL2G05)
